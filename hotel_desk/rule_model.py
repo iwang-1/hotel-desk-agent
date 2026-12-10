@@ -1,5 +1,4 @@
-"""A small rule-based dialog policy (no LLM): booking and cancellation with slot filling and read-back confirmation.
-Any chat model can be swapped in behind the same `model(call, utterance, feedback)` interface."""
+"""A small rule-based dialog policy (no LLM): booking and cancellation with slot filling and read-back confirmation."""
 import re
 from datetime import date
 

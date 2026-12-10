@@ -1,5 +1,4 @@
-"""Call-handling agent harness. The model proposes actions; the harness enforces policy, so a misbehaving model can't
-book/cancel without an explicit caller confirmation, exceed its tool budget, or leak card numbers into transcripts."""
+"""Call-handling agent harness."""
 import re, uuid
 from dataclasses import dataclass, field
 
